@@ -1,0 +1,6 @@
+node_modules/
+*.log
+# Konfigurasi rahasia per lingkungan - jangan pernah di-commit
+.env
+.env.*
+!.env.example
